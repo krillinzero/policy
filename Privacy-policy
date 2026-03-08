@@ -1,0 +1,44 @@
+# Privacy Policy — Core Machines Pinterest Integration
+
+**Last updated:** March 8, 2026
+
+## Overview
+
+This application ("Core Machines Pinterest Publisher") is a personal automation tool
+used solely by its owner to publish digital product listings to a Pinterest account.
+The app is not available to the public and has no end users other than the operator.
+
+## Data Collection
+
+This application does not collect, store, or process any personal data from third parties.
+
+The application interacts only with:
+- The operator's own Pinterest account via the Pinterest API v5
+- The operator's own Gumroad product listings
+
+## Data Use
+
+Data accessed through the Pinterest API is used exclusively to create pins that link
+to the operator's own digital products. No data is sold, shared, or transmitted to
+any third party.
+
+## Data Storage
+
+No Pinterest user data is stored by this application. Product metadata (titles,
+descriptions, image URLs) originates from the operator's own Gumroad store.
+
+## Third-Party Services
+
+This application uses the Pinterest API v5. Use of the Pinterest API is subject to
+Pinterest's own [Terms of Service](https://policy.pinterest.com/en/terms-of-service)
+and [Privacy Policy](https://policy.pinterest.com/en/privacy-policy).
+
+## Contact
+
+For any questions regarding this privacy policy, contact:
+**[your email address]**
+
+## Changes
+
+This policy may be updated at any time. The "Last updated" date above reflects the
+most recent revision.
